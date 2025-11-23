@@ -1,0 +1,66 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+.venv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+Thumbs.db
+
+# Logs
+*.log
+update_log.txt
+batch_update_log.txt
+batch_navigation.log
+!requirements.txt
+
+# Sensitive data - NEVER COMMIT THESE
+*.csv
+!foodchannel_nav.csv
+*.xlsx
+*.xls
+*.xml
+*.pem
+*_key.pem
+*password*
+*secret*
+*credentials*
+*_auth*
+
+# Reports (optional - uncomment if you don't want to track reports)
+# final_report_*.txt
+# errors.csv
+# not_found_*.csv
+
+# Data directories - DO NOT COMMIT ACTUAL DATA
+csv_from_excel/
+backups/
+foodchannel_all_with_navigation_clean*/
+
+# EC2 files
+*.pem
+ec2_*.pem
+wordpress-updater-key.pem
+
+# Temporary files
+*.tmp
+*.bak
+*.swp
+navigation_comparison_report.txt
