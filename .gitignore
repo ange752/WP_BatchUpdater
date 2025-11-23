@@ -63,4 +63,5 @@ wordpress-updater-key.pem
 *.tmp
 *.bak
 *.swp
+*.log
 navigation_comparison_report.txt
